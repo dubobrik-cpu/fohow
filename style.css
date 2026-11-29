@@ -433,3 +433,32 @@ section.zona-b{background:#f1e4c8;border-top:1px solid rgba(154,116,52,.4)}
 section.zona-a .dir,section.zona-a .card,section.zona-a .term,section.zona-a .cond,section.zona-a .step{box-shadow:0 10px 26px -20px rgba(86,0,31,.35)}
 .fld small.good{color:var(--green);font-weight:600}
 .fld small.err{color:var(--red);font-weight:600}
+
+/* 29.11: факты о маркетинг-плане, пример партнёров, две модели */
+.fakty{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:34px}
+@media(min-width:640px){.fakty{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.fakty{grid-template-columns:repeat(4,1fr)}}
+.fakt{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);padding:18px 20px}
+.fakt b{display:block;font:600 22px/1.15 "Cormorant Garamond",serif;color:var(--red);margin-bottom:6px}
+.fakt span{font-size:14.5px;color:var(--ink-soft)}
+.primer-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:900px){.primer-grid{grid-template-columns:1fr 1fr}}
+.dohod{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 10px 26px -20px rgba(86,0,31,.35)}
+.dohod h3{font-size:28px;margin-bottom:12px}
+.dohod-sub{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold-deep);margin:14px 0 8px}
+.dohod ul{list-style:none;padding:0;margin:0;font-size:15.5px}
+.dohod li{padding:5px 0;border-bottom:1px dashed var(--line);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.dohod-sum{margin-top:8px;font-weight:800;color:var(--gold-deep);font-size:20px;text-align:right}
+.dohod-itog{margin-top:16px;padding:12px 16px;border-radius:12px;background:var(--red-soft);color:var(--red);font-weight:800;font-size:18px}
+.dohod-note{margin-top:10px;font-size:13.5px;color:var(--ink-soft)}
+.modeli{display:grid;gap:20px;grid-template-columns:1fr 1fr;max-width:640px;margin:0 auto 26px}
+.modeli figure{margin:0;text-align:center}
+.modeli svg{width:100%;height:auto;display:block}
+.modeli figcaption{margin-top:8px;font:600 20px/1.2 "Cormorant Garamond",serif}
+.modeli-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:8px 14px}
+.modeli-t{width:100%;border-collapse:collapse}
+.modeli-t th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold-deep);text-align:left;padding:12px 10px;border-bottom:1.5px solid var(--gold)}
+.modeli-t td{padding:13px 10px;border-bottom:1px solid var(--line);font-size:16px}
+.modeli-t tr:last-child td{border-bottom:none}
+.modeli-t td:nth-child(n+2),.modeli-t th:nth-child(n+2){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:560px){.modeli figcaption{font-size:16px}.modeli-box{padding:4px 6px}.modeli-t th{letter-spacing:.02em;font-size:10.5px;padding:10px 4px}.modeli-t td{padding:10px 4px;font-size:13px}.modeli-t td:last-child,.modeli-t th:last-child{white-space:normal}}
