@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /napisat.html
+Disallow: /pravka.html
 
 Sitemap: https://fohowfenix.ru/sitemap.xml

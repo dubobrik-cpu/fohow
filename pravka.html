@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="robots" content="noindex, nofollow">
+<title>Правка текстов сайта · Fohow</title>
+<link rel="preload" href="assets/fonts/manrope-normal-cyrillic-9f2868.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-garamond-normal-cyrillic-4f4a82.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<style>
+  .pr-wrap{max-width:760px}
+  .pr-wrap h1{font-size:clamp(32px,4.4vw,44px);margin:8px 0 10px}
+  .pr-lead{color:var(--ink-soft);margin-bottom:24px}
+  .pr-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px;margin-bottom:18px}
+  .pr-box h2{font-size:26px;margin-bottom:12px}
+  .pr-find input{width:100%;font:500 16px/1.5 "Manrope",sans-serif;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;color:var(--ink)}
+  .pr-find input:focus{outline:none;border-color:var(--gold)}
+  details.gr{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:10px}
+  details.gr>summary{cursor:pointer;list-style:none;padding:16px 18px;font:600 21px/1.25 "Cormorant Garamond",serif;color:var(--red);display:flex;justify-content:space-between;gap:12px}
+  details.gr>summary::-webkit-details-marker{display:none}
+  details.gr>summary::after{content:"+";font:700 20px/1 "Manrope",sans-serif;color:var(--gold-deep)}
+  details.gr[open]>summary::after{content:"−"}
+  details.gr>summary b{font:700 12px/1.9 "Manrope",sans-serif;color:#fff;background:var(--red);border-radius:999px;padding:0 9px;margin-left:auto}
+  .gr-in{padding:0 18px 8px}
+  .pole{margin-bottom:16px}
+  .pole label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--gold-deep);margin-bottom:6px}
+  .pole textarea,.pole input{width:100%;font:500 16px/1.5 "Manrope",sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;resize:vertical;overflow:hidden}
+  .pole textarea:focus,.pole input:focus{outline:none;border-color:var(--gold)}
+  .pole.izm textarea,.pole.izm input{border-color:var(--red);background:#fff8f3}
+  .pole .vern{display:none;margin-top:4px}
+  .pole.izm .vern{display:inline-block}
+  .pole small.err{display:block;color:var(--red);font-weight:600;font-size:13px;margin-top:4px}
+  .pr-bar{position:sticky;bottom:0;z-index:5;background:rgba(251,247,238,.96);border-top:1px solid var(--line);padding:12px 0;margin-top:20px;backdrop-filter:blur(6px)}
+  .pr-bar .wrap{max-width:760px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  .pr-bar .schet{font-weight:700;font-size:14.5px;flex:1 1 auto}
+  .pr-bar .link-btn{padding:6px 0}
+  .pr-bar .proverka{width:100%;margin:0}
+  .pr-bar .otvet{width:100%;margin:0}
+  .skryt,[hidden]{display:none!important}
+  .pusto{color:var(--ink-soft);font-size:14.5px;padding:8px 0}
+</style>
+</head>
+<body class="pisat">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-fohow.png" alt="Fohow" width="90" height="30">
+      <span>Ян Шен<small>правка текстов сайта</small></span>
+    </a>
+    <a class="btn btn-line btn-sm" href="index.html" target="_blank" rel="noopener">Открыть сайт</a>
+  </div>
+</header>
+
+<section class="pisat-main">
+  <div class="wrap pr-wrap">
+    <div class="eyebrow">Только для Юлии</div>
+    <h1>Правка текстов сайта</h1>
+    <p class="pr-lead">Здесь можно поменять тексты и цифры главной страницы и свои контакты. Поменяйте нужное и нажмите «Сохранить» внизу. Сайт обновится сам через 1-2 минуты</p>
+
+    <div class="pr-box">
+      <div class="fld" style="margin:0">
+        <span id="kluch-zag">Ключ доступа</span>
+        <input type="password" id="kluch" aria-labelledby="kluch-zag" autocomplete="off" spellcheck="false" placeholder="Тот же ключ, что для блога">
+        <small id="kluch-info">Вставьте ключ один раз, телефон его запомнит</small>
+        <button type="button" class="link-btn" id="kluch-zabyt" hidden>Забыть ключ на этом устройстве</button>
+      </div>
+    </div>
+
+    <div class="pr-box">
+      <h2>Контакты</h2>
+      <p class="pusto" style="padding-top:0">Меняются сразу на всех страницах сайта: в кнопках и внизу страниц</p>
+      <div class="pole" data-k="max"><label for="k-max">Ссылка на MAX</label><input id="k-max" type="url" spellcheck="false"><button type="button" class="link-btn vern">Вернуть как было</button></div>
+      <div class="pole" data-k="tg"><label for="k-tg">Ник в Telegram, без @</label><input id="k-tg" type="text" spellcheck="false" autocapitalize="off"><button type="button" class="link-btn vern">Вернуть как было</button></div>
+      <div class="pole" data-k="yt"><label for="k-yt">Ссылка на YouTube-канал</label><input id="k-yt" type="url" spellcheck="false"><button type="button" class="link-btn vern">Вернуть как было</button></div>
+    </div>
+
+    <div class="pr-box pr-find">
+      <h2>Тексты главной страницы</h2>
+      <input type="search" id="nayti" placeholder="Найти текст: например, Lite или обучение" aria-label="Найти текст">
+    </div>
+    <div id="gruppy"><p class="pusto">Загружаю тексты…</p></div>
+  </div>
+</section>
+
+<div class="pr-bar">
+  <div class="wrap">
+    <span class="schet" id="schet">Правок нет</span>
+    <button type="button" class="link-btn" id="otmena" hidden>Отменить</button>
+    <button type="button" class="btn btn-red" id="sohr" disabled>Сохранить</button>
+    <div class="proverka" id="proverka" aria-live="polite">
+      <div class="pr-red" id="pr-red" hidden></div>
+      <div class="pr-yel" id="pr-yel" hidden></div>
+    </div>
+    <p class="otvet" id="otvet" role="status"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  // Правка без своего сервера: страница читает главную из хранилища сайта на GitHub, меняет только тексты
+  // элементов с меткой data-ed (метки ставит сайт/razmetka-pravki.py) и сохраняет одним сохранением.
+  // Контакты меняются заменой ссылки на всех страницах. Хостинг забирает сайт из GitHub сам.
+  // Ключ тот же, что для блога: личный ключ GitHub только на это хранилище, «Contents: Read and write».
+  var q = new URLSearchParams(location.search);
+  var REPO = 'dubobrik-cpu/fohow', VETKA = q.get('vetka') || 'main';
+  var GH = 'https://api.github.com/repos/' + REPO, LS = 'fohow-blog-kluch';
+  var GLAVNAYA = 'index.html';
+  var STRANICY = ['index.html', 'katalog.html', 'yan-shen.html', 'blog.html', 'feniks.html'];
+  var $ = function(id){ return document.getElementById(id); };
+  var kluch = '', rabota = false, idet = false, stop = {red: [], yellow: []};
+  var ishod = {}, kont = {max: '', tg: '', yt: ''};
+
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#x27;'}[c]; }); }
+  function escTekst(s){ return String(s).replace(/[&<>]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]; }); }
+  // для сравнения: неразрывные пробелы и лишние пробелы не считаем правкой
+  function norm(s){ return String(s).replace(/ /g, ' ').replace(/\s+/g, ' ').trim(); }
+  // числа не разрываются при переносе строки: 2 500 F$, 1 250
+  function chisla(s){
+    s = norm(s);
+    s = s.replace(/(\d) (?=\d{3}(?!\d))/g, '$1 ');
+    s = s.replace(/(\d) (?=(F\$|₽|%))/g, '$1 ');
+    return s;
+  }
+  function lsGet(){ try { return localStorage.getItem(LS) || ''; } catch(e){ return ''; } }
+  function lsSet(v){ try { if(v) localStorage.setItem(LS, v); else localStorage.removeItem(LS); } catch(e){} }
+
+  function nayti(text, spisok){
+    var low = text.toLowerCase().replace(/ё/g,'е'), found = [];
+    (spisok || []).forEach(function(w){
+      var whole = w.charAt(0) === '=', stem = (whole ? w.slice(1) : w).replace(/ё/g,'е');
+      var re = new RegExp('(^|[^а-яa-z0-9])(' + stem.replace(/[.*+?^${}()|[\]\\%]/g,'\\$&') + (whole ? ')(?![а-яa-z0-9])' : '[а-яa-z0-9]*)'), 'gi');
+      var m; while((m = re.exec(low))){ var word = text.substr(m.index + m[1].length, m[2].length); if(found.indexOf(word) < 0) found.push(word); }
+    });
+    return found;
+  }
+
+  // ---- подписи полей по месту на странице ----
+  function podpis(el){
+    var cls = el.classList, t = el.tagName.toLowerCase();
+    var td = el.closest('td,th');
+    if(td){
+      var tr = td.parentNode, tab = td.closest('table'), i = Array.prototype.indexOf.call(tr.children, td);
+      var shapka = tab.querySelector('thead tr'), stolb = shapka && shapka.children[i] ? norm(shapka.children[i].textContent) : '';
+      if(td.tagName === 'TH') return 'Таблица: название столбца';
+      var stroka = norm(tr.children[0].textContent);
+      return i === 0 ? 'Таблица: ' + (stolb || 'название строки') : 'Таблица: ' + stroka + (stolb ? ' · ' + stolb : '');
+    }
+    if(t === 'caption') return 'Название таблицы';
+    if(cls.contains('eyebrow')) return 'Надпись над заголовком';
+    if(t === 'h1' || el.closest('h1')) return 'Главный заголовок' + (t === 'em' ? ', цветная часть' : '');
+    if(t === 'h2') return 'Заголовок блока';
+    if(t === 'h3' || t === 'h4') return 'Заголовок карточки';
+    if(cls.contains('abbr') || cls.contains('num') || cls.contains('cyc')) return 'Значок карточки';
+    if(t === 'a' && cls.contains('btn')) return 'Кнопка';
+    if(t === 'a') return 'Ссылка, текст';
+    if(cls.contains('small-note')) return 'Сноска мелким шрифтом';
+    if(t === 'li') return 'Строка списка';
+    if(t === 'figcaption') return 'Подпись';
+    if(t === 'blockquote' || el.closest('blockquote')) return 'Цитата';
+    if(t === 'b' || t === 'small' || t === 'span') return 'Подпись';
+    return 'Текст';
+  }
+  function gruppa(el){
+    var sec = el.closest('section');
+    if(!sec) return 'Прочее';
+    if(sec.classList.contains('hero')) return 'Первый экран';
+    var h = sec.querySelector('h2');
+    return h ? norm(h.textContent) : 'Прочее';
+  }
+
+  // ---- показ полей ----
+  function pokazat(html){
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var els = doc.querySelectorAll('[data-ed]'), poryadok = [], gr = {};
+    ishod = {};
+    els.forEach(function(el){
+      var k = el.getAttribute('data-ed'), g = gruppa(el);
+      ishod[k] = el.textContent;
+      if(!gr[g]){ gr[g] = []; poryadok.push(g); }
+      gr[g].push({k: k, label: podpis(el), text: norm(el.textContent), dlinny: el.textContent.length > 70});
+    });
+    var out = '';
+    poryadok.forEach(function(g){
+      out += '<details class="gr"><summary>' + esc(g) + '<b hidden>0</b></summary><div class="gr-in">';
+      gr[g].forEach(function(f){
+        out += '<div class="pole" data-k="' + f.k + '"><label for="f-' + f.k + '">' + esc(f.label) + '</label>' +
+               '<textarea id="f-' + f.k + '" rows="1">' + esc(f.text) + '</textarea>' +
+               '<button type="button" class="link-btn vern">Вернуть как было</button></div>';
+      });
+      out += '</div></details>';
+    });
+    $('gruppy').innerHTML = out || '<p class="pusto">На странице нет текстов для правки</p>';
+    $('gruppy').querySelectorAll('textarea').forEach(function(ta){ ta.dataset.bylo = ta.value; });
+    var m =/https:\/\/max\.ru\/[^\s"'<>]+/.exec(html), t = /t\.me\/([A-Za-z0-9_]+)/.exec(html), y = /https:\/\/(www\.)?youtube\.com\/@[^\s"'<>]+/.exec(html);
+    kont = {max: m ? m[0] : '', tg: t ? t[1] : '', yt: y ? y[0] : ''};
+    $('k-max').value = $('k-max').dataset.bylo = kont.max;
+    $('k-tg').value = $('k-tg').dataset.bylo = kont.tg;
+    $('k-yt').value = $('k-yt').dataset.bylo = kont.yt;
+    filtr(); obnovit();
+  }
+  function vysota(ta){
+    (ta ? [ta] : $('gruppy').querySelectorAll('details[open] textarea')).forEach(function(x){ x.style.height = 'auto'; x.style.height = (x.scrollHeight + 4) + 'px'; });
+  }
+
+  // ---- что изменено ----
+  function izmeneniya(){
+    var tex = [], kon = {};
+    $('gruppy').querySelectorAll('.pole').forEach(function(p){
+      var ta = p.querySelector('textarea'), est = norm(ta.value) !== norm(ta.dataset.bylo);
+      p.classList.toggle('izm', est);
+      if(est) tex.push({k: p.dataset.k, text: ta.value, label: p.querySelector('label').textContent});
+    });
+    ['max', 'tg', 'yt'].forEach(function(k){
+      var inp = $('k-' + k), p = inp.parentNode, v = inp.value.trim();
+      if(k === 'tg') v = v.replace(/^@/, '').replace(/^https?:\/\/t\.me\//, '');
+      var est = inp.dataset.bylo !== undefined && v !== inp.dataset.bylo;
+      p.classList.toggle('izm', est);
+      if(est) kon[k] = v;
+    });
+    return {tex: tex, kon: kon};
+  }
+  function oshibkiKontaktov(kon){
+    var e = [];
+    if('max' in kon && !/^https:\/\/max\.ru\/[^\s"'<>]+$/.test(kon.max)) e.push('Ссылка на MAX должна начинаться с https://max.ru/');
+    if('tg' in kon && !/^[A-Za-z0-9_]{5,32}$/.test(kon.tg)) e.push('Ник в Telegram: только латинские буквы, цифры и _, от 5 знаков');
+    if('yt' in kon && !/^https:\/\/(www\.)?youtube\.com\/[^\s"'<>]+$/.test(kon.yt)) e.push('Ссылка на YouTube должна начинаться с https://youtube.com/ или https://www.youtube.com/');
+    return e;
+  }
+  function obnovit(){
+    var iz = izmeneniya(), n = iz.tex.length + Object.keys(iz.kon).length;
+    $('schet').textContent = n ? 'Правок: ' + n : 'Правок нет';
+    $('otmena').hidden = !n;
+    $('gruppy').querySelectorAll('details.gr').forEach(function(d){
+      var c = d.querySelectorAll('.pole.izm').length, b = d.querySelector('summary b');
+      b.hidden = !c; b.textContent = c;
+    });
+    var pustye = iz.tex.filter(function(f){ return !norm(f.text); });
+    var vse = iz.tex.map(function(f){ return f.text; }).join('\n');
+    var red = nayti(vse, stop.red), yel = nayti(vse, stop.yellow), oshK = oshibkiKontaktov(iz.kon);
+    var bloki = [];
+    if(red.length) bloki.push('Эти слова на сайте ставить нельзя, это обещание лечения: <b>' + esc(red.join(', ')) + '</b>. Перепишите, пожалуйста, без них');
+    if(pustye.length) bloki.push('Пустое поле: ' + esc(pustye.map(function(f){ return f.label; }).join(', ')) + '. Если блок нужно убрать совсем, напишите Виктории');
+    oshK.forEach(function(x){ bloki.push(esc(x)); });
+    $('pr-red').hidden = !bloki.length; $('pr-red').innerHTML = bloki.join('<br>');
+    $('pr-yel').hidden = !yel.length;
+    $('pr-yel').innerHTML = yel.length ? 'Проверьте эти слова, с ними легко пообещать лишнее: <b>' + esc(yel.join(', ')) + '</b>. Если всё в порядке, можно сохранять' : '';
+    $('sohr').disabled = idet || !n || bloki.length > 0;
+    return iz;
+  }
+
+  function filtr(){
+    var s = norm($('nayti').value).toLowerCase().replace(/ё/g, 'е');
+    $('gruppy').querySelectorAll('details.gr').forEach(function(d){
+      var est = 0;
+      d.querySelectorAll('.pole').forEach(function(p){
+        var ok = !s || norm(p.querySelector('textarea').value + ' ' + p.querySelector('label').textContent).toLowerCase().replace(/ё/g, 'е').indexOf(s) >= 0;
+        p.classList.toggle('skryt', !ok); if(ok) est++;
+      });
+      d.classList.toggle('skryt', !est);
+      if(s) d.open = est > 0;
+    });
+    vysota();
+  }
+
+  // ---- GitHub ----
+  function soobshchit(vid, html){ $('otvet').className = 'otvet ' + vid; $('otvet').innerHTML = html; }
+  function kluchInfo(vid, text){ $('kluch-info').className = vid; $('kluch-info').textContent = text; }
+  function gh(put, metod, telo){
+    return fetch(GH + put, {
+      method: metod || 'GET', cache: 'no-store',
+      headers: {'Authorization': 'Bearer ' + kluch, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'},
+      body: telo ? JSON.stringify(telo) : undefined
+    }).then(function(r){
+      return r.json().catch(function(){ return {}; }).then(function(d){
+        if(!r.ok){ var e = new Error(d.message || ('код ' + r.status)); e.status = r.status; throw e; }
+        return d;
+      });
+    }, function(){ var e = new Error('нет связи'); e.status = 0; throw e; });
+  }
+  function b64tekst(s){
+    var bin = atob(String(s).replace(/\s/g, '')), u = new Uint8Array(bin.length);
+    for(var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(u);
+  }
+  function fayl(put, ref){ return gh('/contents/' + put + '?ref=' + ref).then(function(d){ return b64tekst(d.content); }); }
+  function ponyatno(e){
+    if(e.status === 401) return 'Ключ не подходит или устарел. Напишите Виктории, она пришлёт новый';
+    if(e.status === 403 || e.status === 404) return 'У этого ключа нет доступа к сайту. Напишите Виктории';
+    if(e.status === 0) return 'Нет связи. Проверьте интернет и нажмите ещё раз';
+    if(e.status === 409 || e.status === 422) return 'Сайт как раз обновлялся. Нажмите ещё раз';
+    return 'Не получилось (' + esc(e.message) + '). Правки не сохранились, напишите Виктории';
+  }
+
+  // замена текста внутри элемента с меткой: между концом открывающего тега и следующим «<»
+  function zamenit(html, k, text){
+    var i = html.indexOf(' data-ed="' + k + '"');
+    if(i < 0 || html.indexOf(' data-ed="' + k + '"', i + 1) >= 0) throw new Error('на странице не нашлось места для текста ' + k + ', напишите Виктории');
+    var a = html.indexOf('>', i) + 1, b = html.indexOf('<', a);
+    return html.slice(0, a) + escTekst(chisla(text)) + html.slice(b);
+  }
+  function zamenitKontakty(html, kon){
+    if(kon.max) html = html.split(kont.max).join(kon.max);
+    if(kon.tg){ html = html.split('t.me/' + kont.tg).join('t.me/' + kon.tg); html = html.split('@' + kont.tg).join('@' + kon.tg); }
+    if(kon.yt) html = html.split(kont.yt).join(kon.yt);
+    return html;
+  }
+
+  function sohranit(iz){
+    var stranicy = Object.keys(iz.kon).length ? STRANICY : [GLAVNAYA];
+    return gh('/git/ref/heads/' + VETKA).then(function(ref){
+      var head = ref.object.sha;
+      return gh('/git/commits/' + head).then(function(c){
+        return Promise.all(stranicy.map(function(p){ return fayl(p, head); })).then(function(f){
+          var tree = [], novayaGl = null;
+          stranicy.forEach(function(p, n){
+            var html = f[n], bylo = html;
+            if(p === GLAVNAYA) iz.tex.forEach(function(x){ html = zamenit(html, x.k, x.text); });
+            html = zamenitKontakty(html, iz.kon);
+            if(p === GLAVNAYA) novayaGl = html;
+            if(html !== bylo) tree.push({path: p, mode: '100644', type: 'blob', content: html});
+          });
+          if(!tree.length) return novayaGl;
+          var opis = 'Правка Юлии с сайта: ' + (iz.tex.length ? 'текстов ' + iz.tex.length : '') +
+                     (Object.keys(iz.kon).length ? (iz.tex.length ? ', ' : '') + 'контакты' : '');
+          return gh('/git/trees', 'POST', {base_tree: c.tree.sha, tree: tree})
+            .then(function(t){ return gh('/git/commits', 'POST', {message: opis, tree: t.sha, parents: [head]}); })
+            .then(function(nc){ return gh('/git/refs/heads/' + VETKA, 'PATCH', {sha: nc.sha, force: false}); })
+            .then(function(){ return novayaGl; });
+        });
+      });
+    });
+  }
+
+  function zagruzitBezKlucha(){
+    fetch(GLAVNAYA, {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : Promise.reject(); })
+      .then(function(h){ if(!rabota) pokazat(h); }).catch(function(){ if(!rabota) $('gruppy').innerHTML = '<p class="pusto">Не удалось загрузить тексты. Обновите страницу</p>'; });
+    fetch('blog/stop-slova.json', {cache: 'no-store'}).then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){ if(d && d.red){ stop = d; obnovit(); } }).catch(function(){});
+  }
+  function proverit(){
+    kluch = $('kluch').value.trim();
+    rabota = false;
+    if(!kluch){ kluchInfo('', 'Вставьте ключ один раз, телефон его запомнит'); $('kluch-zabyt').hidden = true; return; }
+    kluchInfo('', 'Проверяю ключ…');
+    var k = kluch;
+    Promise.all([fayl(GLAVNAYA, VETKA), fayl('blog/stop-slova.json', VETKA)]).then(function(f){
+      if(k !== kluch) return;
+      stop = JSON.parse(f[1]);
+      // свежая версия из хранилища, если ничего ещё не начали править
+      if(!izmeneniya().tex.length) pokazat(f[0]);
+      rabota = true; lsSet(kluch); $('kluch-zabyt').hidden = false;
+      kluchInfo('good', 'Ключ подходит, можно править');
+      obnovit();
+    }).catch(function(e){
+      if(k !== kluch) return;
+      kluchInfo('err', ponyatno(e));
+    });
+  }
+
+  // ---- события ----
+  $('gruppy').addEventListener('input', function(e){ if(e.target.tagName === 'TEXTAREA'){ vysota(e.target); obnovit(); } });
+  $('gruppy').addEventListener('toggle', function(e){ if(e.target.open) vysota(); }, true);
+  document.addEventListener('click', function(e){
+    if(!e.target.classList.contains('vern')) return;
+    var p = e.target.parentNode, x = p.querySelector('textarea,input');
+    x.value = x.dataset.bylo; if(x.tagName === 'TEXTAREA') vysota(x); obnovit();
+  });
+  ['k-max', 'k-tg', 'k-yt'].forEach(function(id){ $(id).addEventListener('input', obnovit); });
+  $('nayti').addEventListener('input', filtr);
+  $('kluch').addEventListener('change', proverit);
+  $('kluch').addEventListener('paste', function(){ setTimeout(proverit, 0); });
+  $('kluch-zabyt').addEventListener('click', function(){ lsSet(''); $('kluch').value = ''; proverit(); });
+  $('otmena').addEventListener('click', function(){
+    document.querySelectorAll('.pole textarea, .pole input').forEach(function(x){ x.value = x.dataset.bylo; });
+    vysota(); obnovit(); soobshchit('', '');
+  });
+  window.addEventListener('beforeunload', function(e){ if(!idet && (izmeneniya().tex.length || Object.keys(izmeneniya().kon).length)){ e.preventDefault(); e.returnValue = ''; } });
+
+  $('sohr').addEventListener('click', function(){
+    if($('sohr').disabled || idet) return;
+    if(!rabota){ soobshchit('err', $('kluch').value.trim() ? 'Ключ не подошёл, смотрите подсказку под ним' : 'Вставьте ключ доступа вверху страницы'); window.scrollTo(0, 0); $('kluch').focus(); return; }
+    var iz = obnovit();
+    idet = true; $('sohr').disabled = true; soobshchit('info', 'Сохраняю…');
+    var popytka = function(){ return sohranit(iz); };
+    popytka().catch(function(e){ if(e.status === 409 || e.status === 422) return popytka(); throw e; }).then(function(novaya){
+      idet = false;
+      if(novaya) pokazat(novaya);
+      soobshchit('good', 'Сохранено. Сайт обновится через 1-2 минуты. <a href="index.html?v=' + Date.now() + '" target="_blank" rel="noopener">Открыть сайт</a>');
+    }).catch(function(e){
+      idet = false; obnovit();
+      soobshchit('err', e.status === undefined ? esc(e.message) : ponyatno(e));
+    });
+  });
+
+  var sohranen = lsGet();
+  zagruzitBezKlucha();
+  if(sohranen){ $('kluch').value = sohranen; proverit(); }
+})();
+</script>
+</body>
+</html>
