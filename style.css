@@ -479,3 +479,13 @@ section.zona-a .dir,section.zona-a .card,section.zona-a .term,section.zona-a .co
 .dohod-shema{margin:4px 0 6px;padding:14px 10px 10px;border-radius:16px;background:var(--cream)}
 .dohod-shema svg{width:100%;max-width:420px;height:auto;display:block;margin:0 auto}
 .dohod-shema figcaption{margin-top:8px;font-size:13.5px;color:var(--ink-soft)}
+/* картинки У-син на странице Ян Шен (Юлия 29.11 10:51) */
+.usin{margin-top:34px}
+.usin-lenta{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--radius);box-shadow:var(--shadow);background:var(--paper)}
+.usin-lenta::-webkit-scrollbar{display:none}
+.usin-sl{flex:0 0 100%;scroll-snap-align:start;margin:0}
+.usin-sl img{display:block;width:100%;height:auto}
+.usin-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:14px;font-weight:700;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.usin-btn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);background:var(--paper);color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+.usin-btn:hover{background:var(--cream)}
+@media(min-width:900px){.usin{max-width:860px;margin-left:auto;margin-right:auto}}

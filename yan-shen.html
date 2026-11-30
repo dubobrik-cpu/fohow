@@ -90,6 +90,17 @@
       <div class="term rise"><span class="abbr">☯</span><h3>Инь и ян</h3><p>Две стороны одного целого, которые не существуют друг без друга. Активное, светлое, движение вверх относят к ян. Спокойное, тень, движение вниз относят к инь. Они могут переходить друг в друга. Здоровье в этой логике значит равновесие, а не победу одной силы над другой</p></div>
       <div class="term rise"><span class="abbr">У-син</span><h3>Пять стихий</h3><p>Мир складывается из пяти стихий, и у каждой своя стадия жизни. Дерево: зарождение. Огонь: рост. Земля: устойчивость. Металл: старение. Вода: завершение цикла. Стихии связаны между собой, и всё в мире проходит через этот круг</p></div>
     </div>
+    <div class="usin rise">
+      <div class="usin-lenta" id="usin-lenta" tabindex="0" aria-label="Картинки про У-син, листайте вбок">
+        <figure class="usin-sl"><img src="assets/usin-1.webp" width="1080" height="939" loading="lazy" alt="У-син: это не совсем «пять элементов». Почему привычный перевод может мешать понять китайскую медицину"></figure>
+        <figure class="usin-sl"><img src="assets/usin-2.webp" width="1080" height="956" loading="lazy" alt="Мы привыкли говорить: дерево, огонь, земля, металл, вода. Но «син» значит движение, действие, способ действовать"></figure>
+        <figure class="usin-sl"><img src="assets/usin-3.webp" width="1080" height="943" loading="lazy" alt="Не «что это?», а «как это действует?»: пять способов проявления процессов"></figure>
+        <figure class="usin-sl"><img src="assets/usin-4.webp" width="1080" height="955" loading="lazy" alt="У-син: это не таблица для запоминания, а закономерности изменений"></figure>
+        <figure class="usin-sl"><img src="assets/usin-5.webp" width="1080" height="963" loading="lazy" alt="Человек тоже постоянно меняется: в нём что-то усиливается, достигает максимума, трансформируется, сокращается, сохраняется"></figure>
+        <figure class="usin-sl"><img src="assets/usin-6.webp" width="1080" height="956" loading="lazy" alt="И тогда по-другому выглядит ТКМ: печень относится к Дереву как характер движения"></figure>
+      </div>
+      <div class="usin-nav"><button type="button" class="usin-btn" data-d="-1" aria-label="Предыдущая картинка">‹</button><span id="usin-n">1 / 6</span><button type="button" class="usin-btn" data-d="1" aria-label="Следующая картинка">›</button></div>
+    </div>
   </div>
 </section>
 
@@ -229,6 +240,12 @@
   if(!('IntersectionObserver' in window)||/snimok/.test(location.search)){els.forEach(function(e){e.classList.add('in')});return}
   var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
   els.forEach(function(e,i){e.style.transitionDelay=(i%4)*70+'ms';io.observe(e)});
+})();
+(function(){
+  var l=document.getElementById('usin-lenta');if(!l)return;var n=document.getElementById('usin-n'),k=l.children.length;
+  function cur(){return Math.round(l.scrollLeft/l.clientWidth)}
+  l.addEventListener('scroll',function(){n.textContent=(cur()+1)+' / '+k},{passive:true});
+  document.querySelectorAll('.usin-btn').forEach(function(b){b.addEventListener('click',function(){var i=Math.max(0,Math.min(k-1,cur()+ +b.dataset.d));l.scrollTo({left:i*l.clientWidth,behavior:'smooth'})})});
 })();
 </script>
 </body>
