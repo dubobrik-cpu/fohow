@@ -491,3 +491,16 @@ section.zona-a .dir,section.zona-a .card,section.zona-a .term,section.zona-a .co
 @media(min-width:900px){.usin{max-width:860px;margin-left:auto;margin-right:auto}}
 /* телефон: «Каталог Fohow» правее, в обведённое Юлией место (29.11 20:04) */
 @media(max-width:599px){.hero .actions{flex-direction:column;align-items:flex-start}.hero .btn-katalog{align-self:flex-end}}
+/* пятилетний план, слайд «40 лет» (Юлия 29.11 06:21 «Это в маркетинг план», «fs везде») */
+.pyat{max-width:640px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px;box-shadow:0 10px 26px -20px rgba(86,0,31,.35)}
+.pyat-os{margin:0 0 10px}.pyat-os svg{width:100%;max-width:460px;height:auto;display:block;margin:0 auto}
+.pyat-gody{list-style:none;margin:0;padding:0}
+.pyat-gody li{display:grid;grid-template-columns:70px 1fr 40px 96px;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-variant-numeric:tabular-nums}
+.pyat-gody .pg{font-weight:700;font-size:14.5px}
+.pyat-gody .pb{height:10px;border-radius:99px;background:var(--cream);overflow:hidden}
+.pyat-gody .pb i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--red))}
+.pyat-gody .pp{font-size:14px;color:var(--ink-soft);text-align:right}
+.pyat-gody b{text-align:right;font-size:15px;color:var(--ink);white-space:nowrap}
+.pyat-itog{margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--red-soft);color:var(--red);font-weight:800;font-size:18px}
+.modeli-head{margin-top:56px}
+@media(max-width:420px){.pyat{padding:16px 12px}.pyat-gody li{grid-template-columns:58px 1fr 34px 84px;gap:7px}.pyat-gody .pg{font-size:13px}.pyat-gody b{font-size:14px}}
