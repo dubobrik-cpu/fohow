@@ -462,3 +462,20 @@ section.zona-a .dir,section.zona-a .card,section.zona-a .term,section.zona-a .co
 .modeli-t tr:last-child td{border-bottom:none}
 .modeli-t td:nth-child(n+2),.modeli-t th:nth-child(n+2){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:560px){.modeli figcaption{font-size:16px}.modeli-box{padding:4px 6px}.modeli-t th{letter-spacing:.02em;font-size:10.5px;padding:10px 4px}.modeli-t td{padding:10px 4px;font-size:13px}.modeli-t td:last-child,.modeli-t th:last-child{white-space:normal}}
+/* лестница S-O-V-M (Юлия 29.11 20:07) */
+.lestnica{display:flex;flex-direction:column-reverse;gap:6px;margin-top:6px}
+.stup{display:flex;flex-direction:column;gap:2px;padding:12px 14px 10px;border-top:3px solid var(--gold);border-left:3px solid var(--gold);background:linear-gradient(180deg,var(--paper),rgba(255,253,248,0))}
+.stup.s2{margin-left:9%}.stup.s3{margin-left:18%}.stup.s4{margin-left:27%}
+.stup b{font:600 34px/1 "Cormorant Garamond",serif}
+.stup.s1 b{color:var(--green)}.stup.s2 b{color:var(--gold-deep)}.stup.s3 b{color:var(--red)}.stup.s4 b{color:var(--ink)}
+.stup span{font-weight:700;font-size:15px;margin-top:6px}
+.stup small{font-size:13.5px;color:var(--ink-soft)}
+@media(min-width:900px){
+  .lestnica{flex-direction:row;align-items:flex-end;gap:0}
+  .stup{flex:1;margin-left:0!important}
+  .stup.s1{min-height:130px}.stup.s2{min-height:175px}.stup.s3{min-height:220px}.stup.s4{min-height:265px}
+}
+/* схемы в примере Андрея и Саши (Юлия 29.11 20:09) */
+.dohod-shema{margin:4px 0 6px;padding:14px 10px 10px;border-radius:16px;background:var(--cream)}
+.dohod-shema svg{width:100%;max-width:420px;height:auto;display:block;margin:0 auto}
+.dohod-shema figcaption{margin-top:8px;font-size:13.5px;color:var(--ink-soft)}
