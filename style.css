@@ -489,3 +489,5 @@ section.zona-a .dir,section.zona-a .card,section.zona-a .term,section.zona-a .co
 .usin-btn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);background:var(--paper);color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
 .usin-btn:hover{background:var(--cream)}
 @media(min-width:900px){.usin{max-width:860px;margin-left:auto;margin-right:auto}}
+/* телефон: «Каталог Fohow» правее, в обведённое Юлией место (29.11 20:04) */
+@media(max-width:599px){.hero .actions{flex-direction:column;align-items:flex-start}.hero .btn-katalog{align-self:flex-end}}
