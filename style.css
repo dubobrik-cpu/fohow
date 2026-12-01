@@ -508,3 +508,16 @@ section.zona-a .dir,section.zona-a .card,section.zona-a .term,section.zona-a .co
 /* Анкета «Голос клиента» (Яндекс Форма), 01.12 */
 .anketa-forma{margin-top:28px;max-width:720px;background:#fff;border:1px solid rgba(154,116,52,.35);border-radius:18px;padding:12px;box-shadow:0 10px 26px -20px rgba(86,0,31,.35)}
 .anketa-forma iframe{display:block;width:100%;max-width:100%;min-height:600px;border:0}
+
+/* Плашка согласия на cookie и ссылки на политику в подвале, 01.12 */
+.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:760px;margin:0 auto;background:var(--paper);color:var(--ink);border:1px solid rgba(154,116,52,.45);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px -18px rgba(86,0,31,.45);display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;font-size:14px;line-height:1.5}
+.cookie-bar[hidden]{display:none}
+.cookie-bar p{flex:1 1 320px;margin:0;color:var(--ink-soft)}
+.cookie-bar a{color:var(--red)}
+.cookie-btns{display:flex;gap:10px;flex-wrap:wrap}
+footer .legal{margin-top:12px;font-size:13px;color:#bfae88}
+.politika{max-width:820px}
+.politika h1{font-family:"Cormorant Garamond",serif;font-size:clamp(32px,5vw,46px);line-height:1.1;margin:10px 0 18px}
+.politika h2{font-family:"Cormorant Garamond",serif;font-size:26px;margin:34px 0 10px}
+.politika p,.politika li{color:var(--ink-soft);margin-bottom:10px}
+.politika ul{padding-left:22px}
