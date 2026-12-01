@@ -26,7 +26,7 @@
     bar.setAttribute('aria-label', 'Согласие на cookie');
     bar.innerHTML =
       '<p>Сайт использует cookie и сервис Яндекс Метрика, чтобы считать посещения. Метрика включится, только если вы согласитесь. ' +
-      'Подробнее в <a href="politika.html">Политике обработки персональных данных</a></p>' +
+      'Подробнее в <a href="/politika.html">Политике обработки персональных данных</a></p>' +
       '<div class="cookie-btns"><button type="button" class="btn btn-red btn-sm" data-c="yes">Принять</button>' +
       '<button type="button" class="btn btn-line btn-sm" data-c="no">Отказаться</button></div>';
     bar.addEventListener('click', function (e) {
