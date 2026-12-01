@@ -504,3 +504,7 @@ section.zona-a .dir,section.zona-a .card,section.zona-a .term,section.zona-a .co
 .pyat-itog{margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--red-soft);color:var(--red);font-weight:800;font-size:18px}
 .modeli-head{margin-top:56px}
 @media(max-width:420px){.pyat{padding:16px 12px}.pyat-gody li{grid-template-columns:58px 1fr 34px 84px;gap:7px}.pyat-gody .pg{font-size:13px}.pyat-gody b{font-size:14px}}
+
+/* Анкета «Голос клиента» (Яндекс Форма), 01.12 */
+.anketa-forma{margin-top:28px;max-width:720px;background:#fff;border:1px solid rgba(154,116,52,.35);border-radius:18px;padding:12px;box-shadow:0 10px 26px -20px rgba(86,0,31,.35)}
+.anketa-forma iframe{display:block;width:100%;max-width:100%;min-height:600px;border:0}
