@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/manrope-normal-cyrillic-9f2868.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-normal-cyrillic-4f4a82.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=0312">
 <link rel="preload" as="image" href="assets/gory-ozero.webp">
 <script src="assets/cookie.js" defer></script>
 </head>
@@ -70,16 +70,15 @@
   <div class="wrap">
     <div class="head rise">
       <div class="eyebrow">Каталог продукции Fohow</div>
-      <h2>Шесть серий продукции</h2>
-      <p>Здесь вся продукция по сериям. Подробно о каждом продукте расскажу лично: напишите, и я подскажу, что подойдёт именно вам</p>
+      <p style="margin-top:14px">Здесь вся продукция по сериям. Подробно о каждом продукте расскажу лично: напишите, и я подскажу, что подойдёт именно вам</p>
     </div>
     <div class="dirs dirs-3">
-      <a class="dir reg rise" href="#s-pitanie"><span class="bar"></span><span class="num">01 · 20 продуктов</span><h3>Оздоровительное питание</h3><p>Эликсиры, капсулы, пастилки, чай, кофе, напитки</p><svg class="cloud"><use href="#cloud"/></svg></a>
-      <a class="dir app rise" href="#s-pribory"><span class="bar"></span><span class="num">02 · 9 приборов</span><h3>Оздоровительные приборы</h3><p>БЭМ, ТИМ, РЭМ, массажёры и девайсы. Можно попробовать на сеансе</p><svg class="cloud"><use href="#cloud"/></svg></a>
-      <a class="dir och rise" href="#s-krasota"><span class="bar"></span><span class="num">03 · 7 продуктов</span><h3>Красота и уход</h3><p>Уход за кожей лица и зубная паста</p><svg class="cloud"><use href="#cloud"/></svg></a>
-      <a class="dir vos rise" href="#s-gigiena"><span class="bar"></span><span class="num">04 · 4 продукта</span><h3>Женская гигиена и здоровье</h3><p>Прокладки, тампоны, набор для интимной гигиены</p><svg class="cloud"><use href="#cloud"/></svg></a>
-      <a class="dir reg rise" href="#s-tekstil"><span class="bar"></span><span class="num">05 · 11 продуктов</span><h3>Функциональный текстиль</h3><p>Пояса, наколенники, матрасы, постельные принадлежности</p><svg class="cloud"><use href="#cloud"/></svg></a>
-      <a class="dir och rise" href="#s-soput"><span class="bar"></span><span class="num">06 · 6 товаров</span><h3>Сопутствующие товары</h3><p>Гели, бальзам, масло и перчатки для массажа</p><svg class="cloud"><use href="#cloud"/></svg></a>
+      <a class="dir reg rise" href="#s-pitanie"><span class="bar"></span><h3>Оздоровительное питание</h3><p>Эликсиры, капсулы, пастилки, чай, кофе, напитки</p><svg class="cloud"><use href="#cloud"/></svg></a>
+      <a class="dir app rise" href="#s-pribory"><span class="bar"></span><h3>Оздоровительные приборы</h3><p>БЭМ, ТИМ, РЭМ, массажёры и девайсы. Можно попробовать на сеансе</p><svg class="cloud"><use href="#cloud"/></svg></a>
+      <a class="dir och rise" href="#s-krasota"><span class="bar"></span><h3>Красота и уход</h3><p>Уход за кожей лица и зубная паста</p><svg class="cloud"><use href="#cloud"/></svg></a>
+      <a class="dir vos rise" href="#s-gigiena"><span class="bar"></span><h3>Женская гигиена и здоровье</h3><p>Прокладки, тампоны, набор для интимной гигиены</p><svg class="cloud"><use href="#cloud"/></svg></a>
+      <a class="dir reg rise" href="#s-tekstil"><span class="bar"></span><h3>Функциональный текстиль</h3><p>Пояса, наколенники, матрасы, постельные принадлежности</p><svg class="cloud"><use href="#cloud"/></svg></a>
+      <a class="dir och rise" href="#s-soput"><span class="bar"></span><h3>Сопутствующие товары</h3><p>Гели, бальзам, масло и перчатки для массажа</p><svg class="cloud"><use href="#cloud"/></svg></a>
     </div>
     <div class="series rise" style="margin-top:22px;margin-bottom:0">
       <div class="series-head"><h3>Всё это культура Ян Шен</h3><span>по книге Ю Фэя</span></div>
@@ -142,6 +141,15 @@
           <a class="ask" href="#seans">Записаться на пробный сеанс <span>→</span></a>
         </div>
       </article>
+      <article class="card rise">
+        <div class="pic"><img src="assets/termokapsula.webp" alt="Термоинфракрасный массажёр ТИМ Fohow" loading="lazy" width="800" height="800"></div>
+        <div class="body">
+          <span class="tag app">Оздоровительные приборы</span>
+          <h3>Массажёр ТИМ</h3>
+          <p>Термоинфракрасный массажёр: прогрев тела паром и в дальнем инфракрасном диапазоне</p>
+          <a class="ask" href="#seans">Записаться на пробный сеанс <span>→</span></a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -155,51 +163,56 @@
     </div>
 
     <div class="series rise" id="s-pitanie">
-      <div class="series-head"><h3>Оздоровительное питание</h3><span>20 продуктов</span></div>
+      <div class="series-head"><h3>Оздоровительное питание</h3></div>
       <div class="bad-warn">Биологически активные добавки. Не являются лекарственным средством</div>
-      <ol>
+      <ul>
         <li>Эликсир «Феникс»</li><li>Эликсир «Легенда Феникса»</li><li>Эликсир «Три Драгоценности»</li><li>Эликсир «Саньцин»</li><li>Капсулы «Линчжи»</li><li>Кальций «Хайцао Гай»</li><li>Питательные пастилки «Гаосен»</li><li>Капсулы «Сюэчинфу»</li><li>Чай «Лювэй»</li><li>Фруктовая паста «Роза Феникс»</li><li>Капсулы «Тасуан»</li><li>Императорский чай «Шунцы» Shun Ci</li><li>Кофе «NMN Ян-Шэн»</li><li>Капсулы с пептидами кордицепса «Молодость Плюс»</li><li>Пастилки с пептидами «Движение Плюс»</li><li>Напиток «Женьшэнь Multi Power»</li><li>Набор для гармонизации конституционального типа организма Slim</li><li>Фруктовые леденцы «Витаминный заряд»</li><li>Леденцы для горла «Лёгкое дыхание»</li><li>Эликсир-концентрат «Окси Баланс» с астаксантином</li>
-      </ol>
+      </ul>
       <a class="ask" href="#zakaz">Спросить про продукт <span>→</span></a>
     </div>
 
     <div class="series rise" id="s-pribory">
-      <div class="series-head"><h3>Оздоровительные приборы</h3><span>9 приборов</span></div>
-      <ol>
-        <li>Ионный массажёр</li><li>Биоэнергомассажёр 3.0 (БЭМ)</li><li>Биоэнергомассажёр 1.0</li><li>Термоинфракрасный массажёр (ТИМ)</li><li>Ревитализирующий энергетический массажёр (РЭМ)</li><li>Активатор водородной воды</li><li>Фасциальный массажёр</li><li>Фотонный лифтинг-девайс</li><li>Термокапсула «SPA-капсула»</li>
-      </ol>
+      <div class="series-head"><h3>Оздоровительные приборы</h3></div>
+      <h4 class="series-sub">Приборы</h4>
+      <ul>
+        <li>Биоэнергомассажёр 3.0 (БЭМ)</li><li>Термоинфракрасный массажёр (ТИМ)</li><li>Ревитализирующий энергетический массажёр (РЭМ)</li>
+      </ul>
+      <h4 class="series-sub">Девайсы</h4>
+      <ul>
+        <li>Ионный массажёр</li><li>Активатор водородной воды</li><li>Фасциальный массажёр</li><li>Фотонный лифтинг-девайс</li>
+      </ul>
       <a class="ask" href="#pribory">Подробнее о приборах <span>→</span></a>
     </div>
 
     <div class="series rise" id="s-krasota">
-      <div class="series-head"><h3>Красота и уход</h3><span>7 продуктов</span></div>
-      <ol>
+      <div class="series-head"><h3>Красота и уход</h3></div>
+      <ul>
         <li>Зубная паста с кордицепсом и линчжи</li><li>Гель Алоэ</li><li>Восстанавливающая сыворотка с минералами</li><li>Базовый полипептидный лифтинг-комплекс против морщин</li><li>Профессиональный полипептидный восстанавливающий комплекс</li><li>Эссенция от морщин вокруг глаз с экстрактом кордицепса</li><li>Увлажняющие патчи Fohow с экстрактом кордицепса</li>
-      </ol>
+      </ul>
       <a class="ask" href="#zakaz">Спросить про продукт <span>→</span></a>
     </div>
 
     <div class="series rise" id="s-gigiena">
-      <div class="series-head"><h3>Женская гигиена и здоровье</h3><span>4 продукта</span></div>
-      <ol>
+      <div class="series-head"><h3>Женская гигиена и здоровье</h3></div>
+      <ul>
         <li>Тампоны «Жемчужина принцессы»</li><li>Комплект гигиенических прокладок</li><li>Ежедневные прокладки</li><li>Набор для интимной гигиены женщин</li>
-      </ol>
+      </ul>
       <a class="ask" href="#zakaz">Спросить про продукт <span>→</span></a>
     </div>
 
     <div class="series rise" id="s-tekstil">
-      <div class="series-head"><h3>Функциональный текстиль</h3><span>11 продуктов</span></div>
-      <ol>
+      <div class="series-head"><h3>Функциональный текстиль</h3></div>
+      <ul>
         <li>Фарадотерапевтический пояс для поясницы</li><li>Фарадотерапевтические наколенники</li><li>Фарадотерапевтический обхват для шеи</li><li>3D матрас</li><li>Комплект функционального постельного белья 6 в 1</li><li>Набор постельных принадлежностей 6 в 1 с квантовым полем</li><li>Шёлковое одеяло</li><li>Массажная подушка из натурального латекса</li><li>Бельё корректирующее 3 в 1</li><li>Ревитализирующая энергетическая Ян-Шэн подушка для сидения с функцией магнитотерапии</li><li>Ревитализирующий энергетический Ян-Шэн матрас с функцией магнитотерапии</li>
-      </ol>
+      </ul>
       <a class="ask" href="#zakaz">Спросить про продукт <span>→</span></a>
     </div>
 
     <div class="series rise" id="s-soput">
-      <div class="series-head"><h3>Сопутствующие товары</h3><span>6 товаров</span></div>
-      <ol>
+      <div class="series-head"><h3>Сопутствующие товары</h3></div>
+      <ul>
         <li>Увлажняющий гель для лица и тела</li><li>Массажный гель «Ян-Шэн Fohow»</li><li>Энергетический бальзам Ян-Шэн</li><li>Массажное масло «Herbal Oil»</li><li>Массажные перчатки</li><li>Крем «Beauty Shape»</li>
-      </ol>
+      </ul>
       <a class="ask" href="#zakaz">Спросить про продукт <span>→</span></a>
     </div>
   </div>
@@ -232,10 +245,10 @@
         </div>
       </article>
       <article class="card rise">
-        <div class="pic"><img src="assets/termokapsula.webp" alt="Термокапсула Fohow SPA-капсула с сумкой для хранения" loading="lazy" width="800" height="800"></div>
+        <div class="pic"><img src="assets/termokapsula.webp" alt="Термоинфракрасный массажёр ТИМ Fohow с сумкой для хранения" loading="lazy" width="800" height="800"></div>
         <div class="body">
           <span class="tag app">Прибор</span>
-          <h3>Термокапсула «SPA-капсула»</h3>
+          <h3>ТИМ (термоинфракрасный массажёр)</h3>
           <p>Прибор для прогрева тела паром и в дальнем инфракрасном диапазоне. Складывается и хранится в сумке</p>
           <a class="ask" href="#zakaz">Спросить про прибор <span>→</span></a>
         </div>
@@ -334,41 +347,17 @@
 
 <section class="zona-a" id="zakaz">
   <div class="wrap">
-    <div class="head center rise" style="text-align:center">
-      <div class="ornament"><svg viewBox="0 0 120 60"><use href="#cloud"/></svg></div>
-      <h2 style="margin-top:18px">Как заказать</h2>
-      <p>Корзины и оплаты на сайте нет. Всё решаем в личном разговоре</p>
-    </div>
-    <div class="steps">
-      <div class="step rise"><h3>Выбрали продукт</h3><p>В каталоге или по совету знакомых</p></div>
-      <div class="step rise"><h3>Написали мне</h3><p>Одна кнопка, и чат открыт</p></div>
-      <div class="step rise"><h3>Обсудили</h3><p>Подскажу, как принимать и что сочетать</p></div>
-      <div class="step rise"><h3>Оформили заказ</h3><p>Заказ вы оформляете сами, подскажу, как это сделать</p></div>
-    </div>
+    <div class="ornament rise" style="margin-bottom:26px"><svg viewBox="0 0 120 60"><use href="#cloud"/></svg></div>
     <div class="contact-btns rise"><a class="btn btn-red" href="https://max.ru/u/f9LHodD0cOLqeYGvfVtmsFAZgKVP3UmAt7sXaoyCzjZPrQbmNvXedQoRRjc" target="_blank" rel="noopener">Написать в MAX</a><a class="btn btn-line" href="https://t.me/hajulli" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn btn-line" href="mailto:fohowfenix@mail.ru">Написать на почту</a></div><p class="contact-yt rise">Напишите название продукта, и я расскажу подробнее</p>
   </div>
 </section>
 
-<section class="zona-b" id="stati">
-  <div class="wrap">
-    <div class="head rise">
-      <div class="eyebrow">Библиотека</div>
-      <h2>Традиционная китайская медицина простыми словами</h2>
-      <p>Статьи по материалам вашего канала. Людям есть что почитать, а поиск Яндекса приводит новых</p>
-    </div>
-    <div class="articles">
-      <div class="art rise"><div class="eyebrow">Основы</div><h3>Инь и Ян: основа традиционной китайской медицины</h3><p>Почему в ТКМ смотрят на человека целиком, а не на отдельный симптом</p></div>
-      <a class="art rise" href="yan-shen.html" style="text-decoration:none;color:inherit;display:block"><div class="eyebrow">Система · уже на сайте</div><h3>Ян Шен: регуляция, очищение, восстановление</h3><p>Три части Ян Шен, пять методов питания и как Fohow создаёт продукцию. По книге Ю Фэя <span style="color:var(--red);font-weight:700;white-space:nowrap">Читать&nbsp;→</span></p></a>
-      <div class="art rise"><div class="eyebrow">Китай</div><h3>Горы Хуаншань и легенда о Жёлтом императоре</h3><p>Почему «Иссиня-чёрные горы» стали Жёлтыми в 747 году</p></div>
-    </div>
-  </div>
-</section>
 
 <footer>
   <div class="wrap">
     <div class="cols">
       <div><h4>Ян Шен</h4><p>Личный представитель Fohow. Помогу разобраться в продукции</p></div>
-      <div><h4>Разделы</h4><p><a href="index.html">Бизнес с Fohow</a> · Каталог · Сеансы · Как заказать · Статьи · <a href="blog.html">Блог</a></p></div>
+      <div><h4>Разделы</h4><p><a href="index.html">Бизнес с Fohow</a> · Каталог · <a href="yan-shen.html">Ян Шен</a> · <a href="blog.html">Блог</a></p></div>
       <div><h4>Связаться</h4><p><a href="https://max.ru/u/f9LHodD0cOLqeYGvfVtmsFAZgKVP3UmAt7sXaoyCzjZPrQbmNvXedQoRRjc" target="_blank" rel="noopener">MAX</a> · <a href="https://t.me/hajulli" target="_blank" rel="noopener">Telegram @hajulli</a> · <a href="https://www.youtube.com/@tkmfohow" target="_blank" rel="noopener">YouTube</a> · <a href="mailto:fohowfenix@mail.ru">fohowfenix@mail.ru</a></p></div>
     </div>
     <div class="warn"><b>Биологически активные добавки. Не являются лекарственным средством.</b> Перед применением проконсультируйтесь с врачом</div>

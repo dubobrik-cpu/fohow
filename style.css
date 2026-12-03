@@ -521,3 +521,8 @@ footer .legal{margin-top:12px;font-size:13px;color:#bfae88}
 .politika h2{font-family:"Cormorant Garamond",serif;font-size:26px;margin:34px 0 10px}
 .politika p,.politika li{color:var(--ink-soft);margin-bottom:10px}
 .politika ul{padding-left:22px}
+
+.series-sub{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600;color:var(--ink);margin:16px 0 6px}
+.series-head+.series-sub{margin-top:0}
+.series ul{columns:1;column-gap:36px;padding-left:22px;color:var(--ink);font-size:15.5px}
+@media(min-width:760px){.series ul{columns:2}}
